@@ -83,6 +83,7 @@ document.addEventListener("DOMContentLoaded", function () {
 |--------|---------|------------|-----|--------|
 | **Dose Certa**: Sistema Inteligente de Controle de Medicamentos Baseado em IoT | Hilquias Santana da Silva, Milena da Silva Martins | Angelo Maggioni e Silva | 2026 | [Acessar](https://drive.google.com/file/d/19CdlTPLEmtYiVnC6UfJq1fmxMyEWjMLv/view?usp=drive_link) |
 | **Driver Time**: Sistema de Agendamento e Atendimento de Oficina Automotiva | Warlysson Vasconcelos de Souza | Angelo Maggioni e Silva | 2026 | [Acessar](https://drive.google.com/file/d/1yTCK8tTP_kQPoN0aGcxjXJGd4s9okykK/view?usp=drive_link) |
+| **SCAR**: Sistema de Controle de Armários com uso de Tecnologias Integradas | Vitor Lopes | Angelo Maggioni e Silva | 2026 | [Acessar](https://drive.google.com/file/d/1UAdYKlT6qd_2xFIxK1-jRTcihrf9fb4x/view?usp=drive_link) |
 | **Extração e Análise de Dados de Rádio FM**: Utilizando SDR com Inteligência Artificial | Thay Guimarães Bellona, Davi Brito do Nascimento | Flávio Miranda de Farias | 2026 | [Acessar](https://sol.sbc.org.br/index.php/webmedia_estendido/article/view/46572) |
 | **MARIOT**: Automação na Amazônia Ocidental | Fredson Gomes da Silva Junior | Angelo Maggioni e Silva | 2025 | [Acessar](https://drive.google.com/file/d/1KJqr54x92Ca-rtW2EW3rH1ZbdMAgbn-o/view?usp=drive_link) |
 | **JOANA**: Um Chatbot para Entrega de Informações sobre Transtorno de Ansiedade | Greyck Paiva | Diego Canizio Lopes | 2025 | [Acessar](https://drive.google.com/file/d/1xQ4uStg9xQKSCPizl_ACkh3GBD3r1PF4/view?usp=drive_link) |
