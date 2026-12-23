@@ -77,7 +77,8 @@ document.addEventListener('DOMContentLoaded', function() {
     padding: 2px 2px 4px;
 }
 
-.calendario td:first-child {
+.calendario td:first-child,
+.calendario td.feriado {
     color: red;
 }
 
@@ -149,10 +150,10 @@ document.addEventListener('DOMContentLoaded', function() {
 <table>
 <thead><tr><th>D</th><th>S</th><th>T</th><th>Q</th><th>Q</th><th>S</th><th>S</th></tr></thead>
 <tbody>
-<tr><td></td><td></td><td></td><td></td><td></td><td>1</td><td>2</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td class="feriado">1</td><td>2</td></tr>
 <tr><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr>
 <tr><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td></tr>
-<tr><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td></tr>
+<tr><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td class="feriado">22</td><td class="feriado">23</td></tr>
 <tr><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td></tr>
 <tr><td>31</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 </tbody>
@@ -225,9 +226,9 @@ document.addEventListener('DOMContentLoaded', function() {
 <thead><tr><th>D</th><th>S</th><th>T</th><th>Q</th><th>Q</th><th>S</th><th>S</th></tr></thead>
 <tbody>
 <tr><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr>
-<tr><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td></tr>
+<tr><td>7</td><td class="feriado">8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td></tr>
 <tr><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td></tr>
-<tr><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td></tr>
+<tr><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td class="feriado">26</td><td>27</td></tr>
 <tr><td>28</td><td>29</td><td>30</td><td>31</td><td></td><td></td><td></td></tr>
 </tbody>
 </table>
@@ -263,7 +264,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <tr><td></td><td></td><td></td><td></td><td>1</td><td>2</td><td>3</td></tr>
 <tr><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr>
 <tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td></tr>
-<tr><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td></tr>
+<tr><td>18</td><td>19</td><td>20</td><td class="feriado">21</td><td>22</td><td>23</td><td>24</td></tr>
 <tr><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td><td></td></tr>
 </tbody>
 </table>
@@ -297,7 +298,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <table>
 <thead><tr><th>D</th><th>S</th><th>T</th><th>Q</th><th>Q</th><th>S</th><th>S</th></tr></thead>
 <tbody>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td>1</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td class="feriado">1</td></tr>
 <tr><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr>
 <tr><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr>
 <tr><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td></tr>
@@ -333,7 +334,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <tbody>
 <tr><td></td><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
 <tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr>
-<tr><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td></tr>
+<tr><td>13</td><td>14</td><td class="feriado">15</td><td>16</td><td>17</td><td>18</td><td>19</td></tr>
 <tr><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td></tr>
 <tr><td>27</td><td>28</td><td>29</td><td>30</td><td></td><td></td><td></td></tr>
 </tbody>
@@ -448,7 +449,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <thead><tr><th>D</th><th>S</th><th>T</th><th>Q</th><th>Q</th><th>S</th><th>S</th></tr></thead>
 <tbody>
 <tr><td></td><td></td><td></td><td>1</td><td>2</td><td>3</td><td>4</td></tr>
-<tr><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td></tr>
+<tr><td class="feriado">5</td><td>6</td><td class="feriado">7</td><td>8</td><td>9</td><td>10</td><td>11</td></tr>
 <tr><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td></tr>
 <tr><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td></tr>
 <tr><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td><td></td><td></td></tr>
@@ -485,7 +486,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <tbody>
 <tr><td></td><td></td><td></td><td></td><td></td><td>1</td><td>2</td></tr>
 <tr><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr>
-<tr><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td></tr>
+<tr><td>10</td><td>11</td><td class="feriado">12</td><td>13</td><td>14</td><td>15</td><td>16</td></tr>
 <tr><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td></tr>
 <tr><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td></tr>
 <tr><td>31</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
@@ -520,9 +521,9 @@ document.addEventListener('DOMContentLoaded', function() {
 <table>
 <thead><tr><th>D</th><th>S</th><th>T</th><th>Q</th><th>Q</th><th>S</th><th>S</th></tr></thead>
 <tbody>
-<tr><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr>
+<tr><td></td><td>1</td><td class="feriado">2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr>
 <tr><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td></tr>
-<tr><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td></tr>
+<tr><td>14</td><td class="feriado">15</td><td>16</td><td>17</td><td>18</td><td class="feriado">19</td><td class="feriado">20</td></tr>
 <tr><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td></tr>
 <tr><td>28</td><td>29</td><td>30</td><td></td><td></td><td></td><td></td></tr>
 </tbody>
@@ -559,7 +560,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <tr><td></td><td></td><td></td><td>1</td><td>2</td><td>3</td><td>4</td></tr>
 <tr><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td></tr>
 <tr><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td></tr>
-<tr><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td></tr>
+<tr><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td><td class="feriado">25</td></tr>
 <tr><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td><td>31</td><td></td></tr>
 </tbody>
 </table>
@@ -594,17 +595,17 @@ document.addEventListener('DOMContentLoaded', function() {
 <table>
 <thead><tr><th>D</th><th>S</th><th>T</th><th>Q</th><th>Q</th><th>S</th><th>S</th></tr></thead>
 <tbody>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td><td>1</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td class="feriado">1</td></tr>
 <tr><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr>
 <tr><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr>
-<tr><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td></tr>
-<tr><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td></tr>
+<tr><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td class="feriado">21</td><td>22</td></tr>
+<tr><td class="feriado">23</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td></tr>
 <tr><td>30</td><td>31</td><td></td><td></td><td></td><td></td><td></td></tr>
 </tbody>
 </table>
 <div class="holidays">
 <p><strong>01</strong> - Confraternização Universal (feriado nacional)</p>
-<p><strong>20</strong> - Dia do Católico (feriado estadual, Lei nº 3.137/2016, transferido do dia 20)</p>
+<p><strong>21</strong> - Dia do Católico (feriado estadual, Lei nº 3.137/2016, transferido do dia 20)</p>
 <p><strong>23</strong> - Dia do Evangélico (feriado estadual, Lei nº 1.538/2004)</p>
 </div>
 </div>
